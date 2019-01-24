@@ -1,0 +1,15 @@
+# An overview of available (relevant) skills, expertise and experience
+
+Please add a your name (affiliation) as an H2 then underneath a comma separated list and I'll try and generate a table from munging everything together (unless someone wants to do that, suggest another way . . .)
+
+Use your own judgement on what might be relevant... 
+
+## Adam Vials Moore (Jisc)
+
+PHP , XML/XSLT , CSS , perl , MySQL , general web , Elastic , informatics , Mac , Linux , LAMP , eprints , Symplectic Elements , ORCID , CLI , unix , architecture design 
+
+## Name (affiliation)
+skill , expertise , etc
+
+
+
