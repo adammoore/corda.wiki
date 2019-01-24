@@ -6,7 +6,7 @@ Bringing together a wide range of open and institutional data sources, it will c
 
 There are currently a number of [[events]] planned to support the development of this project.
 
-The [[reqs]] and [[specs]] are also available, derived from a combination of work by the community and input from Jisc and project team members.
+The [[Specification]] and [[Overall Requirements]] are also available, derived from a combination of work by the community and input from Jisc and project team members.
 
 Currently we are planning the [overall project][https://github.com/adammoore/corda/projects/1] and the [prototype](https://github.com/adammoore/corda/projects/2)
 
