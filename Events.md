@@ -1,8 +1,8 @@
-Planning Call
+## Planning Call
 
 [doodle][soon]
 
-Hackday
+## Hackday
 
 11th February 2019
 Jisc Offices
@@ -12,10 +12,11 @@ London
 EC
 
 
-Follow Up Call
+## Follow Up Call
+
 [doodle][soon]
 
-Community Day Workshop
+## Community Day Workshop
 
 26-27th March 2019
 Jisc Offices
