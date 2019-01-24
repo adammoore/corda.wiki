@@ -8,6 +8,8 @@ There are currently a number of [[events]] planned to support the development of
 
 The [[Specification]] and [[Overall Requirements]] are also available, derived from a combination of work by the community and input from Jisc and project team members.
 
-Currently we are planning the [overall project][https://github.com/adammoore/corda/projects/1] and the [prototype](https://github.com/adammoore/corda/projects/2)
+Currently we are planning the [overall project](https://github.com/adammoore/corda/projects/1) and the [prototype](https://github.com/adammoore/corda/projects/2)
+
+Although most things are within Git, there are a couple of [[External Resources]] being used.
 
 Any Queries should be directed to adam.vialsmoore@jisc.ac.uk
