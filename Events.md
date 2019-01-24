@@ -1,6 +1,6 @@
 ## Planning Call
 
-[doodle][soon]
+[doodle](https://doodle.com/poll/gvtas7z68e2b8hf2)
 
 ## Hackday
 
