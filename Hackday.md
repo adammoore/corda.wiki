@@ -19,7 +19,7 @@ Group development of reqs & specs into implementation goals followed by working 
 * Data Structure
 
 
-Timing(loose)
+## Structure (loose)
 
 Arrival & Registration & COFFEE (__Beverage of your choice__)
 
