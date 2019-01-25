@@ -2,7 +2,7 @@
 
 [doodle](https://doodle.com/poll/gvtas7z68e2b8hf2)
 
-## Hackday
+## [[Hackday]]
 
 11th February 2019  
 Jisc Offices  
