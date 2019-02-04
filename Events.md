@@ -1,5 +1,7 @@
 ## Planning Call
+Skype call Tuesday 5 February 14:00
 
+### Closed
 [doodle](https://doodle.com/poll/gvtas7z68e2b8hf2)
 
 ## [[Hackday]]
@@ -17,6 +19,8 @@ EC4A 1BW
 [doodle][soon]
 
 ## Community Day Workshop
+
+[Details and Booking ](https://www.jisc.ac.uk/events/orcid-community-workshop-and-training-event-26-mar-2019)
 
 26-27th March 2019  
 Jisc Offices  
