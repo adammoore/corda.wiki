@@ -67,8 +67,4 @@ This section defines the particular endpoints that will be needed.
 The Jisc Common Abstraction Layer needs to define specific connector interfaces for interacting with the underlying systems.  Specific connectors for these underlying systems will then need to be developed that expose information via these defined interfaces.
 
 
-Imported from Google Doc
-
-[Req Google Doc](https://docs.google.com/document/d/1mub5eA0jE4vHIVGiT8GUwVPIgJqC9gm5i7ha-nsXVTs/edit?usp=sharing)
-
-Import from the [google doc](https://docs.google.com/document/d/1JwHtuABOA3PHb__h7V3jQsscCv3HvY5dC0XxyR-y9-c/edit#heading=h.ylw7a5m0zebn)
+Imported from the [google doc](https://docs.google.com/document/d/1JwHtuABOA3PHb__h7V3jQsscCv3HvY5dC0XxyR-y9-c/edit#heading=h.ylw7a5m0zebn)
