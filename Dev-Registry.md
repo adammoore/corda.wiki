@@ -8,6 +8,9 @@ Use your own judgement on what might be relevant...
 
 PHP , XML/XSLT , CSS , perl , MySQL , general web , Elastic , informatics , Mac , Linux , LAMP , eprints , Symplectic Elements , ORCID , CLI , unix , architecture design , API , REST, LDAP, Shibboleth / SSO
 
+## Alan Stiles (Open University)
+Perl, XML, JSON, PHP, HTML, CSS, Mac, Linux, PC, EPrints, API
+
 ## Name (affiliation)
 skill , expertise , etc
 
