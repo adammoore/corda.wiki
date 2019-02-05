@@ -39,7 +39,7 @@ In the run-up to the hackday, iterative cycles will be used to firm up the speci
 
 **IMAGE**
 
-The Jisc Common Abstraction Layer is a set a classes / methods for accessing a variety of institutional infrastructure and information in a standard way, without worrying what the specific piece of infrastructure is underneath, It allows the platforms built on top of it to express their information requirements and interactions without having to then customise their installation based on instances in each institution.
+The [[Jisc Common Abstraction Layer]] is a set a classes / methods for accessing a variety of institutional infrastructure and information in a standard way, without worrying what the specific piece of infrastructure is underneath, It allows the platforms built on top of it to express their information requirements and interactions without having to then customise their installation based on instances in each institution.
 
 
 
