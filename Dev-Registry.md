@@ -20,6 +20,8 @@ Python, Spark, Java, PHP, Web Design, ElasticSearch, Italian Food
 ## Tom Renner (Haplo)
 Haplo (CRIS and Repository software), JavaScript, JSON, Ruby, HTML, CSS, APIs, Data structures
 
+## Will Simpson (ORCID)
+Java, Javascript, databases, Linux, ORCID.
 
 ## Name (affiliation)
 skill , expertise , etc
