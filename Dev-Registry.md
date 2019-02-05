@@ -6,7 +6,7 @@ Use your own judgement on what might be relevant...
 
 ## Adam Vials Moore (Jisc)
 
-PHP , XML/XSLT , CSS , perl , MySQL , general web , Elastic , informatics , Mac , Linux , LAMP , eprints , Symplectic Elements , ORCID , CLI , unix , architecture design , API , REST
+PHP , XML/XSLT , CSS , perl , MySQL , general web , Elastic , informatics , Mac , Linux , LAMP , eprints , Symplectic Elements , ORCID , CLI , unix , architecture design , API , REST, LDAP, Shibboleth / SSO
 
 ## Name (affiliation)
 skill , expertise , etc
