@@ -1,8 +1,11 @@
 # Overarching User Story 
-**As a **Research Institution  
+**As a ** Research Institution
+  
 **I want to** be able to access a simple dashboard which tells me which members of my institution have registered ORCID ids 
-**I want this simple dashboard **to include a downloadable report on which members of my institution have registered for ORCID ids 
-**So that I can effectively report on uptake **across the institution, and know which members of my institution to target with advocacy programs  
+
+**I want this simple dashboard ** to include a downloadable report on which members of my institution have registered for ORCID ids 
+
+**So that I can effectively report on uptake ** across the institution, and know which members of my institution to target with advocacy programs  
 
 
 
