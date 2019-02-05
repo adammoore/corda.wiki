@@ -11,6 +11,9 @@ PHP , XML/XSLT , CSS , perl , MySQL , general web , Elastic , informatics , Mac 
 ## Alan Stiles (Open University)
 Perl, XML, JSON, PHP, HTML, CSS, Mac, Linux, PC, EPrints, API
 
+## Will Fyson (EPrints Services)
+EPrints (Repository Software), Perl, MySQL, PHP, XML, JSON, HTML, CSS, Linux, LAMP, ORCID, API, REST, LDAP, Shibboleth / SSO
+
 ## Name (affiliation)
 skill , expertise , etc
 
