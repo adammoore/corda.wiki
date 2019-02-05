@@ -15,7 +15,7 @@ Perl, XML, JSON, PHP, HTML, CSS, Mac, Linux, PC, EPrints, API
 EPrints (Repository Software), Perl, MySQL, PHP, XML, JSON, HTML, CSS, Linux, LAMP, ORCID, API, REST, LDAP, Shibboleth / SSO
 
 ## Matteo Cancellieri (CORE, Open University)
-Python, Hadoop, Java, PHP, Web Design, ElasticSearch, Italian Food
+Python, Spark, Java, PHP, Web Design, ElasticSearch, Italian Food
 
 
 ## Name (affiliation)
