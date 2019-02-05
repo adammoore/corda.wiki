@@ -17,6 +17,9 @@ EPrints (Repository Software), Perl, MySQL, PHP, XML, JSON, HTML, CSS, Linux, LA
 ## Matteo Cancellieri (CORE, Open University)
 Python, Spark, Java, PHP, Web Design, ElasticSearch, Italian Food
 
+## Tom Renner (Haplo)
+Haplo (CRIS and Repository software), JavaScript, JSON, Ruby, HTML, CSS, APIs, Data structures
+
 
 ## Name (affiliation)
 skill , expertise , etc
