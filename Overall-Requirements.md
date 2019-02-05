@@ -1,11 +1,11 @@
 # Overarching User Story 
-**As a ** Research Institution
+**As a** Research Institution
   
 **I want to** be able to access a simple dashboard which tells me which members of my institution have registered ORCID ids 
 
-**I want this simple dashboard ** to include a downloadable report on which members of my institution have registered for ORCID ids 
+**I want this simple dashboard** to include a downloadable report on which members of my institution have registered for ORCID ids 
 
-**So that I can effectively report on uptake ** across the institution, and know which members of my institution to target with advocacy programs  
+**So that I can effectively report on uptake** across the institution, and know which members of my institution to target with advocacy programs  
 
 
 
@@ -97,3 +97,5 @@ This information would help us identify which researchers we need to engage in o
 [1] https://docs.google.com/document/d/1t0ujwCRdCYwZKet2RJVhzuR8tw4vhtXgvo4Tuqfz4QA/edit
 [2] http://ukorcidsupport.jisc.ac.uk/2016/12/reporting-on-the-uk-orcid-apiuse-case-and-hack-day-workshops/
 [3] https://blog.mimas.ac.uk/ukorcidsupport/wp-content/uploads/sites/23/2017/07/What-questions-can-ORCID-answer-for-my-institution.pdf
+
+From [Google Doc](https://docs.google.com/document/d/1mub5eA0jE4vHIVGiT8GUwVPIgJqC9gm5i7ha-nsXVTs/edit#)
