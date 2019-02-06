@@ -26,8 +26,12 @@ Java, Javascript, databases, Linux, ORCID.
 ## Michele Morelli (Cosector University of London)
 Python, Java, Perl, Linux, MySQL, HTML, CSS, Javascript, Eprints (Repository Software), API, XML, JSON.
 
+## Owen Stephens (independent consultant)
+Good with data (XML, XSLT, JSON, *SV, MARC, DC)
+Product ownership, User requirements gathering
+Smattering of Ruby, Python, PHP, Javascript, Perl, HTML, CSS
+
 ## Name (affiliation)
 skill , expertise , etc
-
 
 
