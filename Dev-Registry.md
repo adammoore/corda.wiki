@@ -23,6 +23,9 @@ Haplo (CRIS and Repository software), JavaScript, JSON, Ruby, HTML, CSS, APIs, D
 ## Will Simpson (ORCID)
 Java, Javascript, databases, Linux, ORCID.
 
+## Michele Morelli (Cosector University of London)
+Python, Java, Perl, Linux, MySQL, HTML, CSS, Javascript, Eprints (Repository Software), API, XML, JSON.
+
 ## Name (affiliation)
 skill , expertise , etc
 
