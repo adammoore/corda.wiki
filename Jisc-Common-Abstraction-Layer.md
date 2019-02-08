@@ -12,13 +12,36 @@ For example, the JCAL has a repository function set. An _eprints connector_ woul
 
 ## JCAL Function sets
 
+### Base level common functions
+
+**_Exists_** (**Boolean**)
+Checks that the piece of infrastructure is present
+
+**_Connected_** (**Boolean**)
+Checks that the piece of infrastructure is correctly connected
+
+**_ReturnIDList(format)_** (**LIST**)
+Returns a list of stored ORCID iD from the connected infrastructure in the requested format
+Formats: CSV, XML, JSON
+
 The following function sets are currently in development:
 
 ### Repository
 
+
+
 ### CRIS
 
+
+
 ### HR
+
+**_ReturnDept(format)_** (**LIST**)
+Returns a list of institutional organisational units from the connected infrastructure in the requested format
+Formats: CSV, XML, JSON
+
+Note - should HR include LDAP / AD or should that be separate??
+
 
 ## JCAL Feature Set
 
