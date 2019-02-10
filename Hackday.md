@@ -39,5 +39,10 @@ Next Steps
 
 Wrap up
 
+### Dev Server
+
+IP 63.35.7.234
+[PHPMyAdmin](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-18-04)
+
 
 
