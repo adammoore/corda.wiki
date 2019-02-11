@@ -26,7 +26,7 @@ Formats: CSV, XML, JSON
 
 
 Rough JSON format for data requested:
-
+```
 // JCAL REQUESTS FROM SYSTEMS
 person: {
     emailAddresses:
@@ -72,6 +72,7 @@ singleOrcid: {
         }
     ]
 }
+```
 
 The following function sets are currently in development:
 
