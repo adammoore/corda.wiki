@@ -24,15 +24,60 @@ Checks that the piece of infrastructure is correctly connected
 Returns a list of stored ORCID iD from the connected infrastructure in the requested format
 Formats: CSV, XML, JSON
 
+
+Rough JSON format for data requested:
+
+// JCAL REQUESTS FROM SYSTEMS
+person: {
+    emailAddresses:
+    names:
+    institutions:
+    orcid:
+    orcidIsAuthenticated:
+    repositoryId:
+    crisId:
+    studentRecordSystemId:
+    // Used for matching in JCAL
+    publishedWorks: [
+        {
+            title: 
+            doi: 
+            handle: 
+            issn: 
+            isbn: 
+        }
+    ]
+}
+
+// JCAL THEN COLLATES:
+singleOrcid: {
+    emailAddresses: [],
+    names: [],
+    institutions: [],
+    repositoryId: [],
+    crisIds: [],
+    studentRecordSystemIds: [],
+    authenticatedIn: [],
+    scopusIds: [],
+    // Used for matching in JCAL
+    publishedWorks: [
+        {
+            title: 
+            doi: 
+            handle: 
+            issn: 
+            isbn: 
+            pubmedID:
+            pubmedCentralId:
+        }
+    ]
+}
+
 The following function sets are currently in development:
 
 ### Repository
 
-
-
 ### CRIS
-
-
 
 ### HR
 
