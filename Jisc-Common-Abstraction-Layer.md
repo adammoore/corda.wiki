@@ -88,6 +88,8 @@ Formats: CSV, XML, JSON
 
 Note - should HR include LDAP / AD or should that be separate??
 
+### ORCID Reports
+
 
 ## JCAL Feature Set
 
