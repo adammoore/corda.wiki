@@ -10,6 +10,8 @@ Group development of reqs & specs into implementation goals followed by working 
 
 * Connectors
 
+basic eprints example: curl -u user::password -H"Accept:application/json" http://63.35.7.234/eprints/cgi/users/orcid_api/creators/JSON?creators=admin
+
 * Prototype Interface
 
 * REST
