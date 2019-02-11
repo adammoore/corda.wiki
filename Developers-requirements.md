@@ -19,7 +19,7 @@ As a developer on this project
 As a developer on this project  
 * I want to design an abstraction layer which integrates with existing APIs and databases (ORCID itself, CRISs, Repositories, etc..) via a series of connectors 
 * So that it can be used as a source for our API 
-Collaborative document on requirements
+* Collaborative document on requirements
 https://docs.google.com/document/d/1xcbbEpBTLC-97QNPYyeu68bdaioH0h-CWMo-is5mCeM/edit?usp=sharing
 
 ***
