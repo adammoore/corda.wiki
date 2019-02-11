@@ -31,6 +31,10 @@ Good with data (XML, XSLT, JSON, *SV, MARC, DC)
 Product ownership, User requirements gathering
 Smattering of Ruby, Python, PHP, Javascript, Perl, HTML, CSS
 
+## Monica Duke (Jisc UK ORCID technical and community support)
+Java, Perl, XML/XSLT, HTML/CSS, RDF, DC, ORCID, API, REST
+User requirements for CoRda, ORCID UK consortium member CoRDa target audience
+
 ## Name (affiliation)
 skill , expertise , etc
 
