@@ -92,6 +92,39 @@ Note - should HR include LDAP / AD or should that be separate??
 
 ### ORCID Reports
 
+Possible output from API implemented in ORCID, to export report data.
+
+    {
+        groupID: '4444-4444-4444-4444',
+        group name: 'Test org',
+        clientID: '5555-5555-5555-5555',
+        client name: 'Test client',
+        reportDate: 'YYYY-MM-DD',
+        reportStartDate: 'YYYY-MM-DD',
+        reportEndDate: 'YYYY-MM-DD',
+        emailDomains: [
+            'abc.ac.uk': {
+                recordCount: 123
+            },
+            'def.edu': {
+                recordCount: 456
+            }
+        ]
+        userActions: {
+            AuthorizeP_READ_LIMITED: {
+                totalEvents: 123,
+                uniqueEvents: 456
+            },
+            Authorize_Deny: {
+                totalEvents: 123,
+                uniqueEvents: 456
+            },
+            New-Registration: {
+                totalEvents: 123,
+                uniqueEvents: 456
+            },
+        }
+    }
 
 ## JCAL Feature Set
 
