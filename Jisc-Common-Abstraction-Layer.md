@@ -109,7 +109,7 @@ Possible output from API implemented in ORCID, to export report data.
             'def.edu': {
                 recordCount: 456
             }
-        ]
+        ],
         userActions: {
             AuthorizeP_READ_LIMITED: {
                 totalEvents: 123,
