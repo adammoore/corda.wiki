@@ -74,6 +74,15 @@ singleOrcid: {
         }
     ]
 }
+
+Prototype of the service:
+### Return ID List
+http://63.35.7.234/corda-restler/public/corda/index.php/Downloader/ReturnIDList
+### Ingest data from Haplo
+http://63.35.7.234/corda-restler/public/corda/index.php/DemoConnector/connect
+
+
+
 ```
 
 The following function sets are currently in development:
