@@ -27,6 +27,9 @@ Formats: CSV, XML, JSON
 
 Query endpoint for a test Haplo instance: https://dev7a26.infomanaged.co.uk/api/demojisc-hackday/get-people-data
 
+With: [code for implementing plugin](https://dev7a26.infomanaged.co.uk/api/demojisc-hackday/get-people-data)
+
+
 Rough JSON format for data requested:
 ```
 // JCAL REQUESTS FROM SYSTEMS
