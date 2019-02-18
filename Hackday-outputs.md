@@ -1,6 +1,10 @@
 # Overview 
 
-The COrDa Hackday at Jisc London Offices on 11th February 2019 produced some interesting pieces of work, detailed below
+The COrDa Hackday at Jisc London Offices on 11th February 2019 produced some interesting pieces of work, detailed below. We also further explored the proposed overall framework and it seems necessary that there will be at least some element of caching or storage present in the system going forwards.
+
+(Updated diagram here soon)
+
+Initial outputs used a lightweight JSON format (below) for results but it is more likely that the next iteration would have a schema based on the ORCID person data schema / API
 
 [Haplo People Data](#haplo-people-data-api)
 
