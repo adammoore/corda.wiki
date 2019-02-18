@@ -1,0 +1,128 @@
+# Overview 
+
+The COrDa Hackday at Jisc London Offices on 11th February 2019 produced some interesting pieces of work, detailed below
+
+[Haplo People Data](#haplo-people-data-api)
+
+[eprints ORCID Export plugin](#eprints-orcid-export)
+
+[ORCID Reports](#orcid-reports)
+
+[[Orcid Searches]]
+
+[Service Prototype](#service-prototype)
+
+## Haplo People Data API
+
+From the Haplo CRIS, a list of all the ORCID iD in the system. 
+
+Query endpoint for a test Haplo instance: https://dev7a26.infomanaged.co.uk/api/demojisc-hackday/get-people-data
+
+[code for implementing plugin](https://github.com/haplo-org/jisc-orcid-haplo-hackday)
+
+The first version use an interim JSON Schema (discussions :
+
+```
+// JCAL REQUESTS FROM SYSTEMS
+person: {
+    emailAddresses:
+    names:
+    institutions:
+    orcid:
+    orcidIsAuthenticated:
+    repositoryId:
+    crisId:
+    studentRecordSystemId:
+    // Used for matching in JCAL
+    publishedWorks: [
+        {
+            title: 
+            doi: 
+            handle: 
+            issn: 
+            isbn: 
+        }
+    ]
+}
+
+// JCAL THEN COLLATES:
+singleOrcid: {
+    emailAddresses: [],
+    names: [],
+    institutions: [],
+    repositoryId: [],
+    crisIds: [],
+    studentRecordSystemIds: [],
+    authenticatedIn: [],
+    scopusIds: [],
+    // Used for matching in JCAL
+    publishedWorks: [
+        {
+            title: 
+            doi: 
+            handle: 
+            issn: 
+            isbn: 
+            pubmedID:
+            pubmedCentralId:
+        }
+    ]
+}
+
+## eprints ORCID Export
+
+basic eprints example: 
+
+     curl -u user:password -H"Accept:application/json" http://63.35.7.234/eprints/cgi/users/orcid_api/creators/JSON?creators=admin
+
+[[eprints code]]
+
+## ORCID Reports
+
+Possible output from API implemented in ORCID, to export report data.
+
+    {
+        groupID: '4444-4444-4444-4444',
+        group name: 'Test org',
+        clientID: '5555-5555-5555-5555',
+        client name: 'Test client',
+        reportDate: 'YYYY-MM-DD',
+        reportStartDate: 'YYYY-MM-DD',
+        reportEndDate: 'YYYY-MM-DD',
+        emailDomains: [
+            'abc.ac.uk': {
+                recordCount: 123
+            },
+            'def.edu': {
+                recordCount: 456
+            }
+        ],
+        userActions: {
+            AuthorizeP_READ_LIMITED: {
+                totalEvents: 123,
+                uniqueEvents: 456
+            },
+            Authorize_Deny: {
+                totalEvents: 123,
+                uniqueEvents: 456
+            },
+            New-Registration: {
+                totalEvents: 123,
+                uniqueEvents: 456
+            },
+        }
+    }
+
+## Service Prototype
+
+A service prototype ingests reports from the haplo JSON then produces a report
+
+Prototype of the service:
+### Return ID List
+http://63.35.7.234/corda-restler/public/corda/index.php/Downloader/ReturnIDList
+
+### Ingest data from Haplo
+http://63.35.7.234/corda-restler/public/corda/index.php/DemoConnector/connect
+
+
+ 
