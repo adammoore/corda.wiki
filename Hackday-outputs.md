@@ -10,6 +10,8 @@ The COrDa Hackday at Jisc London Offices on 11th February 2019 produced some int
 
 [[Orcid Searches]]
 
+Owen RingGold thing
+
 [Service Prototype](#service-prototype)
 
 ## Haplo People Data API
@@ -119,7 +121,9 @@ Possible output from API implemented in ORCID, to export report data.
 
 ## Service Prototype
 
-A service prototype ingests reports from the haplo JSON then produces a report
+A service prototype ingests reports from the haplo JSON then produces a report (perhaps it would also use the eprints output as it also has the same JSON format?)
+
+The code is currently the main component of the github repository (it should live on top of [Restler](http://luracast.com/products/restler/) PHP framework)
 
 Prototype of the service:
 ### Return ID List
