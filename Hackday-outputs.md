@@ -85,7 +85,31 @@ basic eprints example:
 
      curl -u user:password -H"Accept:application/json" http://63.35.7.234/eprints/cgi/users/orcid_api/creators/JSON?creators=admin
 
-[[eprints code]]
+returns a JSON which lists ORCID iD,  works and matching eprints user id
+
+```
+[
+  {
+    "orcid": "0000-0002-2085-1908",
+    "eprints": [
+      {
+        "eprintid": 1,
+        "title": "Iterative augmentation of a medical training simulator: Effects of affective metacognitive scaffolding",
+        "uri": "http://63.35.7.234/eprints/id/eprint/1"
+      },
+      {
+        "eprintid": 4,
+        "title": "Funny Evidence: Female Comics are the New Policy Entrepreneurs",
+        "uri": "http://63.35.7.23/eprints/id/eprint/4"
+      }
+    ],
+    "userid": "2"
+  }
+]
+```
+Requires the [generic reporting framework](http://bazaar.eprints.org/1101/)
+
+The two new pieces of code are captured here until better documented: [[eprints code]]
 
 ## ORCID Reports
 
