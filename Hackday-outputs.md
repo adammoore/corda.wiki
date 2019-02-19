@@ -24,6 +24,50 @@ From the Haplo CRIS, a list of all the ORCID iD in the system.
 
 Query endpoint for a test Haplo instance: https://dev7a26.infomanaged.co.uk/api/demojisc-hackday/get-people-data
 
+Example Output:
+
+```
+[
+  {
+    "names": [
+      "Mr Gamaliel Kelly"
+    ],
+    "typeOfPerson": [
+      "Staff"
+    ],
+    "emails": [
+      "gamaliel.kelly@example.org"
+    ],
+    "institutions": [],
+    "studentId": [],
+    "repositoryId": "803wy",
+    "orcid": [],
+    "orcidIsAuthenticated": false,
+    "publishedWorks": []
+  },
+  {
+    "names": [
+      "Mr Fowler Birch"
+    ],
+    "typeOfPerson": [
+      "Staff"
+    ],
+    "emails": [
+      "fowler.birch@example.org"
+    ],
+    "institutions": [],
+    "studentId": [],
+    "repositoryId": "803wq",
+    "orcid": [
+      "3097-1409-2433-5179"
+    ],
+    "orcidIsAuthenticated": false,
+    "publishedWorks": []
+  }
+ ]
+```
+
+
 [code for implementing plugin](https://github.com/haplo-org/jisc-orcid-haplo-hackday)
 
 The first version use an interim JSON Schema (discussions :
