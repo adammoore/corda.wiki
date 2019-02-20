@@ -201,6 +201,19 @@ Prototype of the service:
 ### Return ID List
 http://63.35.7.234/corda-restler/public/corda/index.php/Downloader/ReturnIDList
 
+```
+0000-0001-6487-6050	 Mr Gamaliel Kelly	 ORCID API
+0000-0001-5280-5116	 Ms Wylma Newton	 ORCID API
+0000-0003-3542-4519	 Mrs Ainsley Cole	 ORCID API
+0000-0002-4797-0528	 Mr Antoine Collier	 ORCID API
+3097-1409-2433-5179	Mr Fowler Birch	HAPLO DATA
+0000-0002-9324-3364	 Mr Ludvig Law	 ORCID API 
+9457-4223-9296-6774	Mr Anatol Kent	HAPLO DATA
+0000-0002-3087-6850	 Mr Rodge Wade	 ORCID API
+0000-0002-9360-1782	 Mr Piggy Watkins	 ORCID API
+0000-0002-7459-6703	 Mr Claudius Doyle	 ORCID API
+```
+
 ### Ingest data from Haplo
 http://63.35.7.234/corda-restler/public/corda/index.php/DemoConnector/connect
 
