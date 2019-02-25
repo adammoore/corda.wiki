@@ -1,4 +1,4 @@
-So, at the hackday it became clear that it would be useful (necessary) to build in a storage / caching functionality to the mediating layer (Which we've been calling JCAL) - at least for caching interim results 
+So, at the hackday it became clear that it would be useful (necessary) to build in a storage / caching functionality to the mediating layer (Which we've been calling [JCAL](https://github.com/adammoore/corda/wiki/Jisc-Common-Abstraction-Layer)) - at least for caching interim results 
 
 While mulling the best way of bolting on a NoSQL / MongoDB type thing like the kids do these days, I thought that instead, if we were going storage, maybe that might actually be a bit of a revised approach...
 
