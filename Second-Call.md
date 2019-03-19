@@ -10,7 +10,7 @@ https://github.com/ORCID/ORCID-Source/tree/master/orcid-model/src/main/resources
 It was obvious near the end of the hackday that the system would not be performant without some form of memory - taking the initial one stage real-time 
 
 ### [[Jake]] 
-The system design 
+The system design proposed in the link above was overviewed and discussed...
 
 It was noted that ElastcSearch was an index not a storage layer ( cache), even though it has been leveraged as such before and should have a proper storage underneath it.
 
