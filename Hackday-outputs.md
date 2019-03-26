@@ -14,7 +14,7 @@ Initial outputs used a lightweight JSON format (below) for results but it is mor
 
 [[Orcid Searches]]
 
-Owen RingGold thing
+[Node JS app that looks up ORCiD IDs associated with a Ringgold ID (Github repository)](https://github.com/ostephens/orcid-node)
 
 [Service Prototype](#service-prototype)
 
