@@ -14,7 +14,9 @@ Initial outputs used a lightweight JSON format (below) for results but it is mor
 
 [[Orcid Searches]]
 
-[Node JS app that looks up ORCiD IDs associated with a Ringgold ID (Github repository)](https://github.com/ostephens/orcid-node)
+Application that looks up ORCiD IDs associated with a Ringgold ID:
+* [GitHub Repository](https://github.com/ostephens/orcid-node)
+* [App running on Heroku](https://powerful-chamber-19570.herokuapp.com)
 
 [Service Prototype](#service-prototype)
 
