@@ -222,4 +222,7 @@ http://63.35.7.234/corda-restler/public/corda/index.php/DemoConnector/connect
 ### Collect ORCIDs by ringgold id
 http://63.35.7.234/corda-restler/public/corda/index.php/DownloaderFromRinggold/ReturnIDListByRingold?ringgold=5844
 
- 
+### Download ORCID IDs and affiliation data from the ORCID API
+https://github.com/oacore/orcid-experiments
+### Python Notebook with some work to understand users with an ORCID ID not registered in the institution
+https://notebooks.azure.com/mcancellieri/projects/orcid-wrangler
