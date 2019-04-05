@@ -217,7 +217,10 @@ http://63.35.7.234/corda-restler/public/corda/index.php/Downloader/ReturnIDList
 ```
 
 ### Ingest data from Haplo
-http://63.35.7.234/corda-restler/public/corda/index.php/DemoConnector/connect
+http://63.35.7.234/corda-restler/public/corda/index.php/DemoConnector/haplo_connect
+
+### Ingest data from Haplo
+http://63.35.7.234/corda-restler/public/corda/index.php/DemoConnector/eprints_connect
 
 ### Collect ORCIDs by ringgold id
 http://63.35.7.234/corda-restler/public/corda/index.php/DownloaderFromRinggold/ReturnIDListByRingold?ringgold=5844
