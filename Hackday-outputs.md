@@ -195,7 +195,7 @@ Possible output from API implemented in ORCID, to export report data.
         }
     }
 
-## Service Prototype
+##Service Prototype
 
 A service prototype ingests reports from the haplo JSON then produces a report (perhaps it would also use the eprints output as it also has the same JSON format?)
 
@@ -221,13 +221,35 @@ http://63.35.7.234/corda-restler/public/corda/index.php/Downloader/ReturnIDList
 ### Ingest data from Haplo
 http://63.35.7.234/corda-restler/public/corda/index.php/DemoConnector/haplo_connect
 
-### Ingest data from Haplo
+### Ingest data from ePrints
 http://63.35.7.234/corda-restler/public/corda/index.php/DemoConnector/eprints_connect
 
 ### Collect ORCIDs by ringgold id
 http://63.35.7.234/corda-restler/public/corda/index.php/DownloaderFromRinggold/ReturnIDListByRingold?ringgold=5844
 
+##Other prototypes and experiments
 ### Download ORCID IDs and affiliation data from the ORCID API
 https://github.com/oacore/orcid-experiments
+
 ### Python Notebook with some work to understand users with an ORCID ID not registered in the institution
 https://notebooks.azure.com/mcancellieri/projects/orcid-wrangler
+
+### "Zombie" detector
+Detects ORCIDS which have never been active after first creation
+http://63.35.7.234/cgi-bin/zombie.cgi?0000-0002-2085-1908
+
+### Ruby based Employment lookup
+Very rough demo of retrieving orcid records where the current employment is a specified employer. Employer is looked up using the ringgold or grid id
+Code: https://github.com/anarchist-raccoons/ringorcid
+
+### Find My Researchers:
+Application that looks up ORCiD IDs associated with a Ringgold ID:
+* [GitHub Repository](https://github.com/ostephens/orcid-node)
+* [App running on Heroku](https://powerful-chamber-19570.herokuapp.com)
+
+#### How does it work?
+* Uses public API to search for all ORCID IDs with an affiliation to an institution, using Ringgold ID to specify the institution
+* Fetches the resulting ORCID IDs 200 at a time (maximum API will allow) until all results have been retrieved (SLIGHTLY SLOW)
+* Displays list of ORCID IDs on a web page
+* For each ORCID ID displayed, fetches the full, publicly available, information (VERY SLOW!)
+* Once all full data has been retrieved, make table searchable, sortable and exportable
