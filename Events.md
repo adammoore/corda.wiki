@@ -16,11 +16,11 @@ EC4A 1BW
 
 ## Follow Up Call
 
-[doodle][soon]
+[doodle][closed]
 
 ## Community Day Workshop
 
-[Details and Booking ](https://www.jisc.ac.uk/events/orcid-community-workshop-and-training-event-26-mar-2019)
+[Slides and other outputs](https://www.jisc.ac.uk/events/orcid-community-workshop-and-training-event-26-mar-2019)
 
 26-27th March 2019  
 Jisc Offices  
@@ -29,3 +29,4 @@ Churchgate House
 Manchester  
 M1 6EU
 
+[[workshop-outputs]]
